@@ -1,0 +1,17 @@
+[project]
+name = "loadout-palworld-2026"
+version = "0.3.0"
+description = "Sample preset printer for Palworld"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+loadout-palworld-2026 = "loadout_palworld_2026.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+# jvt2-9415
