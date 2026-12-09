@@ -1,0 +1,5 @@
+# loadout-palworld-2026 gems (build wgqj-893c2d)
+source "https://rubygems.org"
+
+gem "rspec"
+# c7wg-004b
