@@ -1,0 +1,8 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <AssemblyName>loadout-palworld-2026</AssemblyName>
+  </PropertyGroup>
+</Project>
+# 33pd-a3c8
