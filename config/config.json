@@ -1,0 +1,15 @@
+{
+  "build": "wgqj-893c2d",
+  "stack": [
+    "java",
+    "csharp",
+    "ruby"
+  ],
+  "flags": {
+    "core": true,
+    "utils": false,
+    "misc": false
+  },
+  "revision": 892,
+  "rev": "wbdd-65b2"
+}
